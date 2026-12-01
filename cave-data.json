@@ -7433,31 +7433,6 @@
       }
     },
     {
-      "id": "chevillon-nsg-perrieres-2015-fc3r2-a",
-      "domaine": "Domaine Robert Chevillon",
-      "cuvee": "1er Cru Les Perrières",
-      "appellation": "Nuits-Saint-Georges",
-      "region": "Bourgogne",
-      "millesime": "2015",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "F-C3-R2",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": {
-        "valeur_eur": 94.94,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/dom+robert+chevillon+les+perrier+nuit+st+george+premier+cru+cote+de+burgundy+france/2015/europe",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "chevillon-nsg-perrieres-2015-fc3r2-b",
       "domaine": "Domaine Robert Chevillon",
       "cuvee": "1er Cru Les Perrières",
@@ -15838,6 +15813,16 @@
   ],
   "movements": [
     {
+      "id": "u46pha57",
+      "lot": "chevillon-nsg-perrieres-2015-fc3r2-a",
+      "label": "Domaine Robert Chevillon — 1er Cru Les Perrières 2015",
+      "couleur": "rouge",
+      "addr": "F · C3 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1796143993540
+    },
+    {
       "id": "lokldx6y",
       "lot": "bachelet-fils-saintaubin-charmois-2019",
       "label": "Jean-Claude Bachelet et Fils — 1er Cru Le Charmois 2019",
@@ -21626,5 +21611,5 @@
       "ts": 1780704000000
     }
   ],
-  "date": "2026-11-29T12:00:02.658Z"
+  "date": "2026-12-01T16:53:16.536Z"
 }
