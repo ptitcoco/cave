@@ -251,31 +251,6 @@
       }
     },
     {
-      "id": "droin-vaucoupin-2019",
-      "domaine": "Jean-Paul & Benoît Droin",
-      "cuvee": "Vaucoupin",
-      "appellation": "Chablis 1ᵉʳ Cru",
-      "region": "Bourgogne",
-      "millesime": "2019",
-      "couleur": "blanc",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "E-C1-R2",
-      "quantite": 1,
-      "dateEntree": 1780689515976,
-      "cote": {
-        "valeur_eur": 35.89,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/jean+paul+benoit+droin+vaucoupin+chablis+premier+cru+burgundy+france/2019/europe",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "droin-montmains-2020",
       "domaine": "Jean-Paul & Benoît Droin",
       "cuvee": "Montmains",
@@ -15813,6 +15788,16 @@
   ],
   "movements": [
     {
+      "id": "5648egqb",
+      "lot": "droin-vaucoupin-2019",
+      "label": "Jean-Paul & Benoît Droin — Vaucoupin 2019",
+      "couleur": "blanc",
+      "addr": "E · C1 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1796380323562
+    },
+    {
       "id": "u46pha57",
       "lot": "chevillon-nsg-perrieres-2015-fc3r2-a",
       "label": "Domaine Robert Chevillon — 1er Cru Les Perrières 2015",
@@ -21611,5 +21596,5 @@
       "ts": 1780704000000
     }
   ],
-  "date": "2026-12-01T16:53:16.536Z"
+  "date": "2026-12-04T10:32:05.489Z"
 }
