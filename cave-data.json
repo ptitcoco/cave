@@ -1772,7 +1772,7 @@
       "cuvee": "Kalliste",
       "appellation": "Vin de Corse",
       "region": "Corse",
-      "millesime": "2021",
+      "millesime": "2020",
       "couleur": "rouge",
       "format": "75 cl",
       "apogeeDebut": "",
@@ -1796,7 +1796,7 @@
       "cuvee": "Antica",
       "appellation": "Vin de Corse",
       "region": "Corse",
-      "millesime": "2021",
+      "millesime": "2020",
       "couleur": "rouge",
       "format": "75 cl",
       "apogeeDebut": "",
@@ -1813,23 +1813,6 @@
         "url": "",
         "statut": "ok"
       }
-    },
-    {
-      "id": "stiliccionu-vinoteca-carcaghjolo",
-      "domaine": "Domaine U Stiliccionu",
-      "cuvee": "A Vinoteca Carcaghjolo",
-      "appellation": "Vin de Corse",
-      "region": "Corse",
-      "millesime": "",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "G-C2-R3",
-      "quantite": 0,
-      "dateEntree": 1780724463814,
-      "cote": null
     },
     {
       "region": "Corse",
@@ -1860,7 +1843,7 @@
       "casierId": "G-C2-R3",
       "domaine": "Domaine U stiliccionu ",
       "cuvee": "Antica",
-      "apogeeDebut": "2020",
+      "apogeeDebut": "",
       "id": "wjw5d1p0",
       "dateEntree": 1780724957506,
       "cote": {
@@ -1871,7 +1854,8 @@
         "dateReleve": "2026-06-09T00:00:00.000Z",
         "url": "https://www.wine-searcher.com/find/dom+u+stiliccionu+antica+ajaccio+corse+france/0/europe",
         "statut": "ok"
-      }
+      },
+      "millesime": "2020"
     },
     {
       "id": "levet-amethyste-2022",
@@ -9383,23 +9367,6 @@
       }
     },
     {
-      "id": "rossignol-trapet-gevrey-cherbaudes-1er-2019",
-      "domaine": "Domaine Rossignol-Trapet",
-      "cuvee": "1er Cru Les Cherbaudes",
-      "appellation": "Gevrey-Chambertin",
-      "region": "Bourgogne",
-      "millesime": "2019",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "1er Cru | Cote remise a zero le 25/10/2026 : Wine-Searcher avait renvoye statut ok avec une valeur de 0 EUR, et iDealwine ne cote pas ce vin.",
-      "casierId": "F-C5-R3",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": null
-    },
-    {
       "id": "rossignol-trapet-gevrey-cherbaudes-1er-2020",
       "domaine": "Domaine Rossignol-Trapet",
       "cuvee": "1er Cru Les Cherbaudes",
@@ -15784,9 +15751,70 @@
         "url": "",
         "statut": "ok"
       }
+    },
+    {
+      "domaine": "Domaine U Stiliccionu",
+      "region": "Corse",
+      "millesime": 2021,
+      "couleur": "rouge",
+      "format": "75 cl",
+      "apogeeDebut": null,
+      "apogeeFin": null,
+      "casierId": "G-C2-R3",
+      "dateEntree": "2026-12-09",
+      "cote": null,
+      "appellation": "",
+      "id": "u-stiliccionu-a-vinoteca-carcaghjolo-2021-g-c2-r3",
+      "cuvee": "A Vinoteca Carcaghjolo",
+      "quantite": 2,
+      "notes": "Sébastien Poly-Casabianca. Appellation non lisible sur l'étiquette."
+    },
+    {
+      "domaine": "Domaine U Stiliccionu",
+      "region": "Corse",
+      "millesime": 2021,
+      "couleur": "rouge",
+      "format": "75 cl",
+      "apogeeDebut": null,
+      "apogeeFin": null,
+      "casierId": "G-C2-R3",
+      "dateEntree": "2026-12-09",
+      "cote": null,
+      "appellation": "",
+      "id": "u-stiliccionu-antica-2021-g-c2-r3",
+      "cuvee": "Antica",
+      "quantite": 3,
+      "notes": "Sébastien Poly-Casabianca. Appellation non lisible sur l'étiquette."
+    },
+    {
+      "domaine": "Domaine U Stiliccionu",
+      "region": "Corse",
+      "millesime": 2021,
+      "couleur": "rouge",
+      "format": "75 cl",
+      "apogeeDebut": null,
+      "apogeeFin": null,
+      "casierId": "G-C2-R3",
+      "dateEntree": "2026-12-09",
+      "cote": null,
+      "appellation": "",
+      "id": "u-stiliccionu-kalliste-2021-g-c2-r3",
+      "cuvee": "Kalliste",
+      "quantite": 3,
+      "notes": "Sébastien Poly-Casabianca. Appellation non lisible sur l'étiquette."
     }
   ],
   "movements": [
+    {
+      "id": "65mpy700",
+      "lot": "rossignol-trapet-gevrey-cherbaudes-1er-2019",
+      "label": "Domaine Rossignol-Trapet — 1er Cru Les Cherbaudes 2019",
+      "couleur": "rouge",
+      "addr": "F · C5 · R3",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1796667394253
+    },
     {
       "id": "5648egqb",
       "lot": "droin-vaucoupin-2019",
@@ -21594,7 +21622,37 @@
       "delta": 1,
       "reason": "Import",
       "ts": 1780704000000
+    },
+    {
+      "id": "imp-u-stiliccionu-a-vinoteca-carcaghjolo-2021-g-c2-r3",
+      "lot": "u-stiliccionu-a-vinoteca-carcaghjolo-2021-g-c2-r3",
+      "label": "Domaine U Stiliccionu — A Vinoteca Carcaghjolo 2021",
+      "couleur": "rouge",
+      "addr": "G · C2 · R3",
+      "delta": 2,
+      "reason": "Import",
+      "ts": "2026-12-09"
+    },
+    {
+      "id": "imp-u-stiliccionu-antica-2021-g-c2-r3",
+      "lot": "u-stiliccionu-antica-2021-g-c2-r3",
+      "label": "Domaine U Stiliccionu — Antica 2021",
+      "couleur": "rouge",
+      "addr": "G · C2 · R3",
+      "delta": 3,
+      "reason": "Import",
+      "ts": "2026-12-09"
+    },
+    {
+      "id": "imp-u-stiliccionu-kalliste-2021-g-c2-r3",
+      "lot": "u-stiliccionu-kalliste-2021-g-c2-r3",
+      "label": "Domaine U Stiliccionu — Kalliste 2021",
+      "couleur": "rouge",
+      "addr": "G · C2 · R3",
+      "delta": 3,
+      "reason": "Import",
+      "ts": "2026-12-09"
     }
   ],
-  "date": "2026-12-04T10:32:05.489Z"
+  "date": "2026-12-09T13:23:51.691Z"
 }
