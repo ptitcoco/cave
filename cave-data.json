@@ -4791,23 +4791,6 @@
       }
     },
     {
-      "id": "clavelier-vr-hauts-beaux-monts-2016-G-C8-R2",
-      "domaine": "Domaine Bruno Clavelier",
-      "cuvee": "Les Hauts de Beaux Monts - Vieilles Vignes",
-      "appellation": "Vosne-Romanée",
-      "region": "Bourgogne",
-      "millesime": "2016",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "Cote remise a zero le 25/10/2026 : Wine-Searcher avait renvoye statut ok avec une valeur de 0 EUR, et iDealwine ne cote pas ce vin.",
-      "casierId": "G-C8-R2",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": null
-    },
-    {
       "id": "clavelier-vr-hautes-maizieres-2020-G-C8-R2",
       "domaine": "Domaine Bruno Clavelier",
       "cuvee": "Les Hautes Maizières - Vieilles Vignes",
@@ -15806,6 +15789,16 @@
   ],
   "movements": [
     {
+      "id": "7p4bo41f",
+      "lot": "clavelier-vr-hauts-beaux-monts-2016-G-C8-R2",
+      "label": "Domaine Bruno Clavelier — Les Hauts de Beaux Monts - Vieilles Vignes 2016",
+      "couleur": "rouge",
+      "addr": "G · C8 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1796926853996
+    },
+    {
       "id": "65mpy700",
       "lot": "rossignol-trapet-gevrey-cherbaudes-1er-2019",
       "label": "Domaine Rossignol-Trapet — 1er Cru Les Cherbaudes 2019",
@@ -21654,5 +21647,5 @@
       "ts": "2026-12-09"
     }
   ],
-  "date": "2026-12-09T13:23:51.691Z"
+  "date": "2026-12-10T18:20:56.005Z"
 }
