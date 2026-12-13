@@ -6412,7 +6412,7 @@
       "apogeeFin": "",
       "notes": "",
       "casierId": "F-C1-R3",
-      "quantite": 4,
+      "quantite": 3,
       "dateEntree": 1780704000000,
       "cote": {
         "valeur_eur": 100.73,
@@ -15840,6 +15840,16 @@
   ],
   "movements": [
     {
+      "id": "lvaw1qft",
+      "lot": "noellat-vr-village-2018",
+      "label": "Georges Noëllat — Vosne-Romanée 2018",
+      "couleur": "rouge",
+      "addr": "F · C1 · R3",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1797159479570
+    },
+    {
       "id": "imp-peraldi-cardinal-2021-gc2r1",
       "lot": "peraldi-cardinal-2021-gc2r1",
       "label": "Domaine Comte Peraldi — Cuvée du Cardinal 2021",
@@ -21728,5 +21738,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-11T15:44:20.257Z"
+  "date": "2026-12-13T10:58:01.332Z"
 }
