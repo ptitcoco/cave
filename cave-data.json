@@ -15833,12 +15833,22 @@
       "apogeeFin": "",
       "notes": "",
       "casierId": "G-C2-R2",
-      "quantite": 3,
+      "quantite": 2,
       "dateEntree": 1797003702888,
       "cote": null
     }
   ],
   "movements": [
+    {
+      "id": "4paxloii",
+      "lot": "peraldi-cardinal-2015-gc2r2",
+      "label": "Domaine Comte Peraldi — Cuvée du Cardinal 2015",
+      "couleur": "rouge",
+      "addr": "G · C2 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1797270709920
+    },
     {
       "id": "lvaw1qft",
       "lot": "noellat-vr-village-2018",
@@ -21738,5 +21748,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-13T10:58:01.332Z"
+  "date": "2026-12-14T17:51:52.946Z"
 }
