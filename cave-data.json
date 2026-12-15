@@ -5492,31 +5492,6 @@
       }
     },
     {
-      "id": "champy-hcb-clou377-2022",
-      "domaine": "Domaine Boris Champy",
-      "cuvee": "Clou 377",
-      "appellation": "Bourgogne Hautes-Côtes de Beaune",
-      "region": "Bourgogne",
-      "millesime": "2022",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "G-C9-R4",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": {
-        "valeur_eur": 34.74,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-09T00:00:00.000Z",
-        "url": "https://www.wine-searcher.com/find/dom+bories+champy+altitude+377+bourgogne+haut+cote+de+beaune+burgundy+france/2022/europe",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "gras-saint-romain-2022",
       "domaine": "Alain Gras",
       "cuvee": "",
@@ -15840,6 +15815,16 @@
   ],
   "movements": [
     {
+      "id": "0n5feed8",
+      "lot": "champy-hcb-clou377-2022",
+      "label": "Domaine Boris Champy — Clou 377 2022",
+      "couleur": "rouge",
+      "addr": "G · C9 · R4",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1797360545606
+    },
+    {
       "id": "4paxloii",
       "lot": "peraldi-cardinal-2015-gc2r2",
       "label": "Domaine Comte Peraldi — Cuvée du Cardinal 2015",
@@ -21748,5 +21733,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-14T17:51:52.946Z"
+  "date": "2026-12-15T18:49:12.968Z"
 }
