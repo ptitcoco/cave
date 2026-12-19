@@ -251,31 +251,6 @@
       }
     },
     {
-      "id": "droin-montmains-2020",
-      "domaine": "Jean-Paul & Benoît Droin",
-      "cuvee": "Montmains",
-      "appellation": "Chablis 1ᵉʳ Cru",
-      "region": "Bourgogne",
-      "millesime": "2020",
-      "couleur": "blanc",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "E-C1-R2",
-      "quantite": 1,
-      "dateEntree": 1780689515976,
-      "cote": {
-        "valeur_eur": 37.05,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/jean+paul+benoit+droin+montmains+chablis+premier+cru+burgundy+france/2020/europe",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "droin-mont-de-milieu-2020",
       "domaine": "Jean-Paul & Benoît Droin",
       "cuvee": "Mont de Milieu",
@@ -15815,6 +15790,16 @@
   ],
   "movements": [
     {
+      "id": "nvi6ubw4",
+      "lot": "droin-montmains-2020",
+      "label": "Jean-Paul & Benoît Droin — Montmains 2020",
+      "couleur": "blanc",
+      "addr": "E · C1 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1797704667703
+    },
+    {
       "id": "0n5feed8",
       "lot": "champy-hcb-clou377-2022",
       "label": "Domaine Boris Champy — Clou 377 2022",
@@ -21733,5 +21718,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-15T18:49:12.968Z"
+  "date": "2026-12-19T18:24:30.389Z"
 }
