@@ -10191,31 +10191,6 @@
       }
     },
     {
-      "id": "arlaud-msd-cheseaux-1er-2017",
-      "domaine": "Domaine Arlaud",
-      "cuvee": "1er Cru Aux Cheseaux",
-      "appellation": "Morey-Saint-Denis",
-      "region": "Bourgogne",
-      "millesime": "2017",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "1er Cru",
-      "casierId": "F-C6-R2",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": {
-        "valeur_eur": 79.89,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/dom+arlaud+aux+cheseaux+morey+st+denis+premier+cru+cote+de+nuit+burgundy+france/2017/europe",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "arlaud-msd-village-2019-r2",
       "domaine": "Domaine Arlaud",
       "cuvee": "",
@@ -15789,6 +15764,16 @@
     }
   ],
   "movements": [
+    {
+      "id": "aoanpquq",
+      "lot": "arlaud-msd-cheseaux-1er-2017",
+      "label": "Domaine Arlaud — 1er Cru Aux Cheseaux 2017",
+      "couleur": "rouge",
+      "addr": "F · C6 · R2",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1797874696222
+    },
     {
       "id": "nvi6ubw4",
       "lot": "droin-montmains-2020",
@@ -21718,5 +21703,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-19T18:24:30.389Z"
+  "date": "2026-12-21T17:38:18.414Z"
 }
