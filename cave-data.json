@@ -6487,7 +6487,7 @@
       "apogeeFin": "",
       "notes": "",
       "casierId": "F-C1-R5",
-      "quantite": 3,
+      "quantite": 1,
       "dateEntree": 1780704000000,
       "cote": {
         "valeur_eur": 79.89,
@@ -11139,31 +11139,6 @@
       }
     },
     {
-      "id": "albert-morot-beaune-greves-2018",
-      "domaine": "Albert Morot",
-      "cuvee": "1er Cru Les Grèves",
-      "appellation": "Beaune",
-      "region": "Bourgogne",
-      "millesime": "2018",
-      "couleur": "rouge",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "D-C1-R1",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": {
-        "valeur_eur": 61.37,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/albert+morot+les+greves+beaune+premier+cru+cote+de+burgundy+france/2018",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "albert-morot-beaune-greves-2023",
       "domaine": "Albert Morot",
       "cuvee": "1er Cru Les Grèves",
@@ -12192,31 +12167,6 @@
       }
     },
     {
-      "id": "hgermain-meursault-limozin-2017-r3",
-      "domaine": "Henri Germain et Fils",
-      "cuvee": "Limozin",
-      "appellation": "Meursault",
-      "region": "Bourgogne",
-      "millesime": "2017",
-      "couleur": "blanc",
-      "format": "75 cl",
-      "apogeeDebut": "",
-      "apogeeFin": "",
-      "notes": "",
-      "casierId": "D-C9-R3",
-      "quantite": 1,
-      "dateEntree": 1780704000000,
-      "cote": {
-        "valeur_eur": 129.68,
-        "devise": "EUR",
-        "source": "wine-searcher (calculateur de cave)",
-        "valeurLocation": "Europe (HT)",
-        "dateReleve": "2026-06-08T14:35:09.921Z",
-        "url": "https://www.wine-searcher.com/find/henri+germain+limozin+meursault+cote+de+beaune+burgundy+france/2017",
-        "statut": "ok"
-      }
-    },
-    {
       "id": "hgermain-chassagne-morgeot-fairendes-2018-r3",
       "domaine": "Henri Germain et Fils",
       "cuvee": "Morgeot 1er Cru Les Fairendes",
@@ -12956,14 +12906,14 @@
       "cuvee": "1er Cru En Remilly",
       "appellation": "Saint-Aubin",
       "region": "Bourgogne",
-      "millesime": "",
+      "millesime": "2023",
       "couleur": "blanc",
       "format": "75 cl",
       "apogeeDebut": "",
       "apogeeFin": "",
       "notes": "Millésime non visible sur photo",
       "casierId": "D-C11-R1",
-      "quantite": 9,
+      "quantite": 7,
       "dateEntree": 1780704000000,
       "cote": {
         "valeur_eur": 46.31,
@@ -15741,7 +15691,7 @@
       "apogeeFin": "",
       "notes": "",
       "casierId": "G-C2-R1",
-      "quantite": 3,
+      "quantite": 2,
       "dateEntree": 1797003702888,
       "cote": null
     },
@@ -15764,6 +15714,76 @@
     }
   ],
   "movements": [
+    {
+      "id": "0hclv3jv",
+      "lot": "peraldi-cardinal-2014-gc2r1",
+      "label": "Domaine Comte Peraldi — Cuvée du Cardinal 2014",
+      "couleur": "rouge",
+      "addr": "G · C2 · R1",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798100009067
+    },
+    {
+      "id": "vu35i5yd",
+      "lot": "noellat-vr-village-2020",
+      "label": "Georges Noëllat — Vosne-Romanée 2020",
+      "couleur": "rouge",
+      "addr": "F · C1 · R5",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798099944649
+    },
+    {
+      "id": "y9rkm28m",
+      "lot": "noellat-vr-village-2020",
+      "label": "Georges Noëllat — Vosne-Romanée 2020",
+      "couleur": "rouge",
+      "addr": "F · C1 · R5",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798099944048
+    },
+    {
+      "id": "7zc15s5b",
+      "lot": "langoureau-saint-aubin-1er-en-remilly",
+      "label": "Domaine Sylvain Langoureau — 1er Cru En Remilly",
+      "couleur": "blanc",
+      "addr": "D · C11 · R1",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798099747580
+    },
+    {
+      "id": "j8canfsm",
+      "lot": "langoureau-saint-aubin-1er-en-remilly",
+      "label": "Domaine Sylvain Langoureau — 1er Cru En Remilly",
+      "couleur": "blanc",
+      "addr": "D · C11 · R1",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798099746781
+    },
+    {
+      "id": "vmnm49tb",
+      "lot": "hgermain-meursault-limozin-2017-r3",
+      "label": "Henri Germain et Fils — Limozin 2017",
+      "couleur": "blanc",
+      "addr": "D · C9 · R3",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798099581891
+    },
+    {
+      "id": "0arynnln",
+      "lot": "albert-morot-beaune-greves-2018",
+      "label": "Albert Morot — 1er Cru Les Grèves 2018",
+      "couleur": "rouge",
+      "addr": "D · C1 · R1",
+      "delta": -1,
+      "reason": "Sortie",
+      "ts": 1798046990210
+    },
     {
       "id": "u1aqzqpt",
       "lot": "voillot-volnay-caillerets-2018-G-C8-R4",
@@ -21713,5 +21733,5 @@
       "ts": 1780687691444
     }
   ],
-  "date": "2026-12-22T17:21:25.705Z"
+  "date": "2026-12-24T08:13:33.546Z"
 }
